@@ -1,0 +1,100 @@
+/* Charcoal + Netflix red theme */
+:root {
+	--charcoal-900:#141414;
+	--charcoal-800:#1c1c1e;
+	--charcoal-700:#2a2a2d;
+	--charcoal-600:#3a3a3e;
+	--red:#E50914;
+	--red-dark:#B20710;
+	--text:#f2f2f2;
+	--text-muted:#b3b3b3;
+}
+
+:root.theme-dark body {
+	background-color:var(--charcoal-800);
+	background-image:radial-gradient(ellipse at top, #26262a 0%, var(--charcoal-800) 55%, var(--charcoal-900) 100%);
+	background-attachment:fixed;
+	min-height:100vh;
+	color:var(--text);
+}
+
+:root.theme-dark :focus-visible {
+	outline:2px solid var(--red);
+	outline-offset:3px;
+}
+
+:root.theme-dark a:not(.button) { color:var(--red); }
+:root.theme-dark a:not(.button):hover { color:#ff3b45; }
+
+.avatar {
+	box-shadow:0 0 0 3px var(--charcoal-800), 0 0 0 6px var(--red);
+}
+
+h1 {
+	color:var(--text);
+}
+h1::after {
+	content:"";
+	display:block;
+	width:3rem;
+	height:4px;
+	margin:var(--spacing-s) auto 0;
+	background:var(--red);
+	border-radius:2px;
+}
+
+.button-stack {
+	display:flex;
+	flex-direction:column;
+	align-items:center;
+}
+
+.section-heading {
+	margin:var(--spacing-l) auto var(--spacing-m);
+	max-width:22rem;
+	font-size:var(--scale-1);
+	font-weight:800;
+	line-height:1.35;
+	color:var(--text);
+	text-align:center;
+}
+
+.button {
+	transition:transform .15s ease, background-color .15s ease, border-color .15s ease, box-shadow .15s ease;
+}
+
+.button-github {
+	--button-text:#ffffff;
+	--button-background:var(--red);
+	--button-border:1px solid var(--red);
+}
+.button-github:hover {
+	--button-background:var(--red-dark);
+	--button-border:1px solid var(--red-dark);
+	transform:translateY(-2px);
+	box-shadow:0 6px 18px rgba(229, 9, 20, .35);
+}
+
+.button-project {
+	--button-text:var(--text);
+	--button-background:var(--charcoal-700);
+	--button-border:1px solid var(--charcoal-600);
+	border-left:4px solid var(--red);
+	font-size:1rem;
+}
+.button-project:hover {
+	--button-background:#333337;
+	border-color:var(--red);
+	transform:translateY(-2px);
+	box-shadow:0 6px 18px rgba(0, 0, 0, .45);
+}
+
+.emoji {
+	margin-right:0.5rem;
+	font-size:1.15rem;
+	line-height:1;
+}
+
+footer {
+	color:var(--text-muted);
+}
