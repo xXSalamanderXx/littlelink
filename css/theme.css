@@ -98,3 +98,67 @@ h1::after {
 footer {
 	color:var(--text-muted);
 }
+
+/* Buy Me a Coffee support section */
+.visually-hidden {
+	position:absolute;
+	width:1px;
+	height:1px;
+	overflow:hidden;
+	clip:rect(0 0 0 0);
+	white-space:nowrap;
+}
+
+.support-box {
+	margin:var(--spacing-xl, 3rem) auto 0;
+	max-width:22rem;
+	padding:1.5rem 1.25rem;
+	background:var(--charcoal-700);
+	border:1px solid rgba(229, 9, 20, .45);
+	border-radius:.75rem;
+	box-shadow:0 0 14px rgba(229, 9, 20, .25), inset 0 0 12px rgba(229, 9, 20, .06);
+	text-align:center;
+	transition:border-color .25s ease, box-shadow .25s ease, transform .25s ease;
+}
+.support-box:hover,
+.support-box:focus-within {
+	border-color:var(--red);
+	box-shadow:0 0 26px rgba(229, 9, 20, .5), inset 0 0 18px rgba(229, 9, 20, .12);
+	transform:translateY(-2px);
+}
+
+.support-message {
+	margin:0 0 1.25rem;
+	font-size:.95rem;
+	line-height:1.55;
+	color:var(--text);
+}
+.support-heart {
+	margin-right:.4rem;
+	color:var(--red);
+}
+
+.bmc-button {
+	display:inline-block;
+	border-radius:.5rem;
+	transition:transform .15s ease, filter .15s ease;
+}
+.bmc-button img {
+	display:block;
+	width:217px;
+	height:60px;
+	border-radius:.5rem;
+}
+.bmc-button:hover { transform:translateY(-2px); filter:brightness(1.05); }
+
+.coffee-count {
+	margin:1rem 0 0;
+	font-size:.95rem;
+	color:var(--text);
+}
+.coffee-count strong { color:var(--red); }
+
+@media (prefers-reduced-motion: reduce) {
+	.support-box, .bmc-button { transition:none; }
+	.support-box:hover, .bmc-button:hover { transform:none; }
+}
